@@ -1,0 +1,14 @@
+1 IDENT x
+1 AFFECT =
+1 IDENT y
+1 OP_ARITH +
+1 ENTIER 1
+1 DELIM ;
+2 IDENT a
+2 OP_COMP <=
+2 IDENT b
+2 ERREUR caractere_inconnu @
+2 IDENT c
+2 OP_COMP ==
+2 IDENT d
+2 ERREUR caractere_inconnu $

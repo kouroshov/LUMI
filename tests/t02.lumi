@@ -1,0 +1,4 @@
+var our_variable = 10;
+si our_variable >= 5 alors
+    afficher(our_variable * 2);
+fin

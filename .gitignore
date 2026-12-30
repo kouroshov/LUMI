@@ -1,0 +1,8 @@
+﻿# Fichiers generes par flex / gcc
+lumi.c
+lumi
+lumi.exe
+# Sorties obtenues par les tests
+tests/*.obtenu
+# Archives de rendu
+*.zip
